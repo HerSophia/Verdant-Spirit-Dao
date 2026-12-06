@@ -3343,8 +3343,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.14.1:
-    resolution: {integrity: sha512-qsfTb5Ao4nre9krFweqj8k5bVU7KxgsP4WkLO/ITTuiJkbitCzYBY+Aum5KTKRhY0wDr8VJ1RILsTCSUtPd1kQ==}
+  minimizer-webpack-plugin@5.15.0:
+    resolution: {integrity: sha512-Hq9fxhXGzaLlC9fbTlDhvUHrxEWIvIUjRI0CC1FZXQOgj1vgWjfcKLX1MJ6D1lCytfLKIAB+Hxd5Y0VInOn8Hw==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -4124,14 +4124,14 @@ packages:
   symbol-tree@3.2.4:
     resolution: {integrity: sha512-9QNk5KwDF+Bvz+PyObkmSYjI5ksVUYtjW7AU22r2NKcfLJcXp96hkDWU3+XndOsUb+AQ9QhfzfCT2O+CNWT5Tw==}
 
-  tabbable@6.5.2:
-    resolution: {integrity: sha512-XgdnB1nGU6KU4VgMnZPaZCx7M1hBrLyEiZYau2G2gq9UT0d7d4FUBlNX7vvPlm/B1vk1PjrzJBx9Lbv4fsqS9g==}
+  tabbable@6.5.3:
+    resolution: {integrity: sha512-j4SIctxVKG30ZFqT+NETm1f6NS5fiE6WGCXvwvwnUTKB1GptoRzY1oHbBroG2B7aAalbCOVwXZouUXqgbwnEAQ==}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
-  tapable@2.3.5:
-    resolution: {integrity: sha512-d3v8XoKcB6f2Ez2phHYI8ywkzkSoApnmrgnEkd9JWSZAaWpUI9xWYJFpe1Qorw+iUCnPGAXSZzCQXxmsMib8IA==}
+  tapable@2.3.6:
+    resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
   terser-webpack-plugin@5.6.1:
@@ -5546,7 +5546,7 @@ snapshots:
   '@types/webpack@5.28.5(lightningcss@1.33.0)(postcss@8.5.34)(webpack-cli@6.0.1)':
     dependencies:
       '@types/node': 26.6.11
-      tapable: 2.3.5
+      tapable: 2.3.6
       webpack: 5.113.0(lightningcss@1.33.0)(postcss@8.5.34)(webpack-cli@6.0.1)
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -6636,7 +6636,7 @@ snapshots:
   enhanced-resolve@5.27.2:
     dependencies:
       graceful-fs: 4.2.12
-      tapable: 2.3.5
+      tapable: 2.3.6
 
   entities@1.1.2: {}
 
@@ -7061,7 +7061,7 @@ snapshots:
 
   focus-trap@7.8.0:
     dependencies:
-      tabbable: 6.5.2
+      tabbable: 6.5.3
 
   follow-redirects@1.16.3: {}
 
@@ -7326,7 +7326,7 @@ snapshots:
       html-minifier-terser: 6.1.0
       lodash: 4.18.1
       pretty-error: 4.0.0
-      tapable: 2.3.5
+      tapable: 2.3.6
     optionalDependencies:
       webpack: 5.113.0(lightningcss@1.33.0)(postcss@8.5.34)(webpack-cli@6.0.1)
 
@@ -7865,7 +7865,7 @@ snapshots:
   mini-css-extract-plugin@2.10.2(webpack@5.113.0):
     dependencies:
       schema-utils: 4.8.6(webpack@5.113.0)
-      tapable: 2.3.5
+      tapable: 2.3.6
       webpack: 5.113.0(lightningcss@1.33.0)(postcss@8.5.34)(webpack-cli@6.0.1)
 
   minimatch@10.2.6:
@@ -7883,7 +7883,7 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.14.1(lightningcss@1.33.0)(postcss@8.5.34)(webpack@5.113.0):
+  minimizer-webpack-plugin@5.15.0(lightningcss@1.33.0)(postcss@8.5.34)(webpack@5.113.0):
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.6(webpack@5.113.0)
@@ -8667,11 +8667,11 @@ snapshots:
 
   symbol-tree@3.2.4: {}
 
-  tabbable@6.5.2: {}
+  tabbable@6.5.3: {}
 
   tailwindcss@4.3.5: {}
 
-  tapable@2.3.5: {}
+  tapable@2.3.6: {}
 
   terser-webpack-plugin@5.6.1(lightningcss@1.33.0)(postcss@8.5.34)(webpack@5.113.0):
     dependencies:
@@ -8772,7 +8772,7 @@ snapshots:
     dependencies:
       chalk: 4.1.2
       enhanced-resolve: 5.27.2
-      tapable: 2.3.5
+      tapable: 2.3.6
       tsconfig-paths: 4.2.0
 
   tsconfig-paths@4.2.0:
@@ -9213,9 +9213,9 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.1(lightningcss@1.33.0)(postcss@8.5.34)(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.15.0(lightningcss@1.33.0)(postcss@8.5.34)(webpack@5.113.0)
       schema-utils: 4.8.6(webpack@5.113.0)
-      tapable: 2.3.5
+      tapable: 2.3.6
       watchpack: 2.6.4
       webpack-sources: 3.7.1
     optionalDependencies:
