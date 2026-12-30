@@ -2232,8 +2232,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  electron-to-chromium@1.5.515:
-    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
+  electron-to-chromium@1.5.516:
+    resolution: {integrity: sha512-qcVQGedSRCTGwKH73iaJeqt8zolKv69/exvw/V3bQrXvsMdlHtN39bQyXd9VbiqnItnpdrpB4Bod6+YSJHIRXg==}
 
   email-addresses@5.0.0:
     resolution: {integrity: sha512-4OIPYlA6JXqtVn8zpHpGiI7vE6EQOAg16aGnDMIAlZVinnoZ8208tW1hAbjWydgN/4PLTT9q+O1K6AH/vALJGw==}
@@ -2814,12 +2814,12 @@ packages:
     resolution: {integrity: sha512-T1gkAiYYDWYx3V5Bmyu7HcfcvL7mUrTWiM6yOfa3PIphViJ/gFPbvidQ+veqSOHci/PxBcDabeUNCzpOODJZig==}
     engines: {node: '>= 14'}
 
-  https-proxy-agent@5.0.1:
-    resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
+  https-proxy-agent@5.0.2:
+    resolution: {integrity: sha512-yAXyNsx9X87q1Namyg9a9LYZNUMd6M9wFD5irvg3Too5ISu8s9Is0RUcp862tYBiHme4Pga6hcpkI9AFUxIGyg==}
     engines: {node: '>= 6'}
 
-  https-proxy-agent@7.0.6:
-    resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
+  https-proxy-agent@7.0.7:
+    resolution: {integrity: sha512-4dSsCwudKOIIbrSiIobseg/r+lweE7/fM6i7pfyi3XfWfESIDDy2J2hPD8WkrYpQdMSUVXoneLItp6yU0+9pLQ==}
     engines: {node: '>= 14'}
 
   iconv-lite@0.6.3:
@@ -3071,8 +3071,8 @@ packages:
   json-schema-traverse@0.4.1:
     resolution: {integrity: sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg==}
 
-  json-schema-traverse@1.0.0:
-    resolution: {integrity: sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==}
+  json-schema-traverse@1.1.0:
+    resolution: {integrity: sha512-//F+WGC8uFp9ueYWUKQhHohF6O7Gud7No1BI/o8OsZ/i/m3AshiQbfgyz3tsTrdpATdM9o8/ngzoK2OmGRGeWw==}
 
   json-stable-stringify-without-jsonify@1.0.1:
     resolution: {integrity: sha512-Bdboy+l7tA3OGW6FjyFHWkP5LuByj1Tk33Ljyq0axyzdk9//JSi2u3fP1QSmd1KNwq6VOKYGlAu87CisVir6Pw==}
@@ -3338,8 +3338,8 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
-  minimatch@11.0.30:
-    resolution: {integrity: sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -5621,7 +5621,7 @@ snapshots:
       '@typescript-eslint/types': 8.79.0
       '@typescript-eslint/visitor-keys': 8.79.0
       debug: 4.4.3
-      minimatch: 11.0.30
+      minimatch: 11.0.31
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.1(typescript@5.9.3)
@@ -6006,7 +6006,7 @@ snapshots:
     dependencies:
       fast-deep-equal: 3.1.5
       fast-uri: 3.1.9
-      json-schema-traverse: 1.0.0
+      json-schema-traverse: 1.1.0
       require-from-string: 2.0.2
 
   algoliasearch@5.68.0:
@@ -6110,7 +6110,7 @@ snapshots:
     dependencies:
       follow-redirects: 1.16.3
       form-data: 4.0.7
-      https-proxy-agent: 5.0.1
+      https-proxy-agent: 5.0.2
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -6148,7 +6148,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.515
+      electron-to-chromium: 1.5.516
       node-releases: 2.0.71
       update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
@@ -6606,7 +6606,7 @@ snapshots:
       minimatch: 10.2.6
       semver: 7.8.6
 
-  electron-to-chromium@1.5.515: {}
+  electron-to-chromium@1.5.516: {}
 
   email-addresses@5.0.0: {}
 
@@ -6855,7 +6855,7 @@ snapshots:
       eslint: 9.39.5(jiti@2.7.0)
       eslint-import-context: 0.2.2(unrs-resolver@1.13.0)
       is-glob: 4.0.3
-      minimatch: 11.0.30
+      minimatch: 11.0.31
       semver: 7.8.6
       stable-hash-x: 0.2.0
       unrs-resolver: 1.13.0
@@ -7366,14 +7366,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@5.0.1:
+  https-proxy-agent@5.0.2:
     dependencies:
       agent-base: 6.0.2
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@7.0.6:
+  https-proxy-agent@7.0.7:
     dependencies:
       agent-base: 7.1.4
       debug: 4.4.3
@@ -7627,7 +7627,7 @@ snapshots:
       decimal.js: 10.6.0
       html-encoding-sniffer: 4.0.0
       http-proxy-agent: 7.0.2
-      https-proxy-agent: 7.0.6
+      https-proxy-agent: 7.0.7
       is-potential-custom-element-name: 1.0.1
       nwsapi: 2.2.28
       parse5: 7.3.0
@@ -7653,7 +7653,7 @@ snapshots:
 
   json-schema-traverse@0.4.1: {}
 
-  json-schema-traverse@1.0.0: {}
+  json-schema-traverse@1.1.0: {}
 
   json-stable-stringify-without-jsonify@1.0.1: {}
 
@@ -7878,7 +7878,7 @@ snapshots:
     dependencies:
       brace-expansion: 5.1.6
 
-  minimatch@11.0.30:
+  minimatch@11.0.31:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.6
